@@ -1,0 +1,30 @@
+# ElytraMerge language file (English)
+# Color codes use the section sign (§).
+# Placeholders: %material% (material name), %value% (numeric value).
+
+# Display name of the merged elytra, keyed by the chestplate material.
+display-names:
+  NETHERITE_CHESTPLATE: "§6Netherite Elytra"
+  DIAMOND_CHESTPLATE: "§bDiamond Elytra"
+  IRON_CHESTPLATE: "§fIron Elytra"
+  GOLDEN_CHESTPLATE: "§eGolden Elytra"
+  CHAINMAIL_CHESTPLATE: "§7Chainmail Elytra"
+  LEATHER_CHESTPLATE: "§cLeather Elytra"
+  default: "§fReinforced Elytra"
+
+# Material name inserted into the "fused" lore line.
+material-names:
+  NETHERITE_CHESTPLATE: "§6Netherite"
+  DIAMOND_CHESTPLATE: "§bDiamond"
+  IRON_CHESTPLATE: "§fIron"
+  GOLDEN_CHESTPLATE: "§eGolden"
+  CHAINMAIL_CHESTPLATE: "§7Chainmail"
+  LEATHER_CHESTPLATE: "§cLeather"
+  default: "§fUnknown"
+
+lore:
+  fused: "§7Fused with %material%§7 chestplate"
+  armor: "§9+%value% Armor"
+  toughness: "§9+%value% Armor Toughness"
+  knockback: "§9+10% Knockback Resistance"
+  fireproof: "§6Fireproof"
