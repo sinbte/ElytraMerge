@@ -1,6 +1,6 @@
 # ElytraMerge
 
-A lightweight [Folia](https://github.com/PaperMC/Folia) plugin that lets players combine a chestplate with an elytra on an anvil, so the elytra inherits the chestplate's armor, toughness and enchantments.
+A lightweight minecraft plugin that lets players combine a chestplate with an elytra on an anvil, so the elytra inherits the chestplate's armor, toughness and enchantments.
 
 ## Features
 
